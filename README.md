@@ -81,6 +81,29 @@ My personal portfolio website showcasing my education, technical skills and deve
 To become a skilled Software Engineer, develop real-world applications, strengthen my technical knowledge and contribute to meaningful software projects.
 
 ---
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=naveen0408a-ui&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=naveen0408a-ui&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 🌟 My Developer Journey
+
+- 📚 Learning new programming concepts.
+- 💻 Practicing coding regularly.
+- 🚀 Building real-world projects.
+- 🎯 Working towards becoming a Software Engineer.
+
+</div>
+
 
 ## 📫 Connect With Me
 
